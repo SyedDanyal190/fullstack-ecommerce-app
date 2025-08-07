@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 39, "column": 0}, "map": {"version":3,"sources":["file:///E:/Next.js%20Projects/real-state/components/navbar.tsx"],"sourcesContent":["'use client';\r\n\r\nimport Link from 'next/link';\r\nimport { usePathname } from 'next/navigation';\r\n\r\nexport default function Navbar() {\r\n  const pathname = usePathname();\r\n\r\n  return (\r\n    <nav style={{ display: 'flex', gap: '20px', padding: '10px', backgroundColor: '#333' }}>\r\n      <Link href=\"/\" style={{ color: pathname === '/' ? 'yellow' : 'white' }}>Home</Link>\r\n      <Link href=\"/about\" style={{ color: pathname === '/about' ? 'yellow' : 'white' }}>About</Link>\r\n      <Link href=\"/contact\" style={{ color: pathname === '/contact' ? 'yellow' : 'white' }}>Contact</Link>\r\n    </nav>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;AAEA;AACA;AAHA;;;;AAKe,SAAS;IACtB,MAAM,WAAW,CAAA,GAAA,kIAAA,CAAA,cAAW,AAAD;IAE3B,qBACE,8OAAC;QAAI,OAAO;YAAE,SAAS;YAAQ,KAAK;YAAQ,SAAS;YAAQ,iBAAiB;QAAO;;0BACnF,8OAAC,4JAAA,CAAA,UAAI;gBAAC,MAAK;gBAAI,OAAO;oBAAE,OAAO,aAAa,MAAM,WAAW;gBAAQ;0BAAG;;;;;;0BACxE,8OAAC,4JAAA,CAAA,UAAI;gBAAC,MAAK;gBAAS,OAAO;oBAAE,OAAO,aAAa,WAAW,WAAW;gBAAQ;0BAAG;;;;;;0BAClF,8OAAC,4JAAA,CAAA,UAAI;gBAAC,MAAK;gBAAW,OAAO;oBAAE,OAAO,aAAa,aAAa,WAAW;gBAAQ;0BAAG;;;;;;;;;;;;AAG5F","debugId":null}}]
+}
